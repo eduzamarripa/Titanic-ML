@@ -1,0 +1,19 @@
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+.venv/
+streamlit_env/
+
+# Configuración de Jupyter
+.ipynb_checkpoints/
+
+# Archivos del sistema
+.DS_Store
+
+# Secretos y credenciales
+.env
+.streamlit/secrets.toml
